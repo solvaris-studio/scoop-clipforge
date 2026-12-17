@@ -12,7 +12,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-APP_REPO = "DrummingBird1/clipforge-app"
+APP_REPO = "solvaris-studio/clipforge-app"
 MANIFEST = Path(__file__).resolve().parent.parent / "bucket" / "clipforge.json"
 
 

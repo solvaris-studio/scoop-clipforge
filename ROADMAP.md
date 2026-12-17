@@ -1,6 +1,6 @@
 # Roadmap: scoop-clipforge
 
-A [Scoop](https://scoop.sh) bucket that installs [ClipForge](https://github.com/DrummingBird1/clipforge-app), a local video studio for Windows. The bucket holds one manifest, `bucket/clipforge.json`.
+A [Scoop](https://scoop.sh) bucket that installs [ClipForge](https://github.com/solvaris-studio/clipforge-app), a local video studio for Windows. The bucket holds one manifest, `bucket/clipforge.json`.
 
 This file is the source of truth for the project plan. There is no separate changelog: the git log has one commit per released version.
 
